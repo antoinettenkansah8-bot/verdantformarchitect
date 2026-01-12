@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Verdant Form Architects</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="site-nav container">
+      <div class="logo" tabindex="0">Verdant Form Architects</div>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small-hero">
+      <div class="hero-content container">
+        <h1>Selected Work</h1>
+        <p class="lede">A curated selection of our built projects and prototypes — considered, sustainable, enduring.</p>
+      </div>
+    </section>
+
+    <section class="container portfolio-section reveal">
+      <div class="portfolio-controls">
+        <div class="filter-group" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="*">All</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+          <button class="filter-btn" data-filter="civic">Civic</button>
+        </div>
+        <input class="search-input" type="search" placeholder="Search projects..." aria-label="Search projects">
+      </div>
+
+      <div class="gallery-grid" aria-live="polite">
+        <figure class="gallery-item" tabindex="0" role="button" data-category="residential" data-title="Sky Garden Apartments">
+          <img src="A7.jpg" alt="Sky Garden Apartments">
+          <figcaption>
+            <strong>Sky Garden Apartments</strong>
+            <span>Residential • Net‑zero</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button" data-category="commercial" data-title="Solar Canopy HQ">
+          <img src="one.jpg" alt="Solar Canopy Headquarters">
+          <figcaption>
+            <strong>Solar Canopy HQ</strong>
+            <span>Commercial • Solar integrated</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button" data-category="civic" data-title="Community Pavilion">
+          <img src="img6.jpg" alt="Community Pavilion">
+          <figcaption>
+            <strong>Community Pavilion</strong>
+            <span>Civic • Timber structure</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button" data-category="residential" data-title="Riverside House">
+          <img src="img1.jpg" alt="Riverside House">
+          <figcaption>
+            <strong>Riverside House</strong>
+            <span>Residential • Passive design</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button" data-category="commercial" data-title="Green Office">
+          <img src="img7.jpg" alt="Green Office">
+          <figcaption>
+            <strong>Green Office</strong>
+            <span>Commercial • Adaptive façade</span>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button" data-category="civic" data-title="Market Hall">
+          <img src="img8.jpg" alt="Market Hall">
+          <figcaption>
+            <strong>Market Hall</strong>
+            <span>Civic • Community first</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2024 Verdant Form Architects</p>
+      <p>Email: studio@verdantarchitects.com | Phone: +233 123 456 789</p>
+    </div>
+  </footer>
+
+  <!-- lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <div class="lb-inner">
+      <img class="lb-img" src="" alt="">
+      <div class="lb-caption"></div>
+      <button class="lb-prev" aria-label="Previous">‹</button>
+      <button class="lb-next" aria-label="Next">›</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

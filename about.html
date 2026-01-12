@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Verdant Form Architects</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="site-nav container">
+      <div class="logo" tabindex="0">Verdant Form Architects</div>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="about-page">
+    <section class="about-hero">
+      <div class="hero-content container">
+        <h1>About Our Studio</h1>
+        <p class="lede">Founded in 2015, we specialize in sustainable architectural solutions that balance beauty with environmental responsibility.</p>
+      </div>
+    </section>
+
+    <section class="container story">
+      <div class="story-grid">
+        <div class="story-text">
+          <h2>Our Story</h2>
+          <p>Verdant Form Architects was founded on the conviction that buildings should enhance—not diminish—the natural world. From our first project, we've committed to creating spaces that breathe with their environments.</p>
+          <p>Every design decision is made with the future in mind. We measure success not just by aesthetics or budget, but by the lasting environmental impact of what we build.</p>
+          <ul class="timeline-list">
+            <li><strong>2015</strong> Studio founded by Dr. Ama Serwah & Kwame Asante</li>
+            <li><strong>2017</strong> First LEED Platinum certified project</li>
+            <li><strong>2019</strong> Expanded to 20+ team members</li>
+            <li><strong>2023</strong> 50+ sustainable projects completed</li>
+          </ul>
+        </div>
+        <div class="story-stats">
+          <div class="stat">
+            <div class="stat-value" data-target="50">0</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" data-target="12">0</div>
+            <div class="stat-label">Years Active</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" data-target="20">0</div>
+            <div class="stat-label">Team Members</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" data-target="100">0</div>
+            <div class="stat-label">% Carbon Offset</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team container">
+      <h2>Our Leadership Team</h2>
+      <div class="team-grid">
+        <div class="team-card" data-name="Dr. Ama Serwah" data-role="Lead Architect & Sustainability Director" data-bio="Dr. Serwah pioneered sustainable design practices in West Africa. With a Ph.D. in Environmental Design, she leads our strategic vision." data-img="img3.jpg">
+          <img src="img3.jpg" alt="Dr. Ama Serwah">
+          <div class="team-info">
+            <h3>Dr. Ama Serwah</h3>
+            <p>Lead Architect & Sustainability Director</p>
+          </div>
+        </div>
+        <div class="team-card" data-name="Kwame Asante" data-role="Design Principal & Structural Engineer" data-bio="Kwame brings 15+ years of structural expertise. His innovative approaches to passive design have become our studio hallmark." data-img="img2.jpg">
+          <img src="img2.jpg" alt="Kwame Asante">
+          <div class="team-info">
+            <h3>Kwame Asante</h3>
+            <p>Design Principal & Structural Engineer</p>
+          </div>
+        </div>
+        <div class="team-card" data-name="Ama Owusu" data-role="Materials & Sustainability Lead" data-bio="Ama researches and sources materials that minimize environmental impact without compromising durability." data-img="team3.jpg">
+          <img src="team3.jpg" alt="Ama Owusu">
+          <div class="team-info">
+            <h3>Ama Owusu</h3>
+            <p>Materials & Sustainability Lead</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 style="text-align:center;margin:2rem 0 1rem;">Accreditations & Memberships</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;text-align:center;">
+        <div class="badge" style="display:block;padding:1rem;background:var(--card);border-radius:12px;">LEED Platinum Certified</div>
+        <div class="badge" style="display:block;padding:1rem;background:var(--card);border-radius:12px;">BREEAM Accredited</div>
+        <div class="badge" style="display:block;padding:1rem;background:var(--card);border-radius:12px;">Green Building Council</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2024 Verdant Form Architects</p>
+      <p>Email: studio@verdantarchitects.com | Phone: +233 123 456 789</p>
+    </div>
+  </footer>
+
+  <div class="team-modal" id="team-modal" aria-hidden="true" role="dialog" aria-labelledby="team-modal-title">
+    <div class="team-modal-inner">
+      <button class="modal-close" aria-label="Close dialog">✕</button>
+      <img class="modal-img" src="" alt="">
+      <h2 id="team-modal-title"></h2>
+      <p class="modal-role"></p>
+      <p class="modal-bio"></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

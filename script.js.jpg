@@ -1,0 +1,123 @@
+ // ===== SIMPLE WEBSITE FUNCTIONALITY =====
+
+// Wait for page to load
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // ===== 1. MOBILE MENU TOGGLE =====
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    
+    if (menuToggle) {
+        menuToggle.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+        });
+    }
+    
+    // ===== 2. ENERGY SAVINGS CALCULATOR =====
+    // This is GREAT for oral defense - you can explain the logic!
+    function calculateSavings() {
+        // Get values
+        const buildingType = document.getElementById('building-type').value;
+        const energyBill = parseFloat(document.getElementById('energy-bill').value);
+        const resultDiv = document.getElementById('result');
+        
+        // Simple validation
+        if (!energyBill || energyBill < 0) {
+            alert('Please enter a valid energy bill amount');
+            return;
+        }
+        
+        // Calculate savings (simple formula)
+        let savingsRate;
+        if (buildingType === 'residential') {
+            savingsRate = 0.35; // 35% savings
+        } else {
+            savingsRate = 0.45; // 45% savings
+        }
+        
+        const monthlySavings = energyBill * savingsRate;
+        const annualSavings = monthlySavings * 12;
+        
+        // Show results
+        resultDiv.innerHTML = `
+            <h3>Estimated Savings:</h3>
+            <p><strong>Monthly:</strong> $${monthlySavings.toFixed(2)}</p>
+            <p><strong>Yearly:</strong> $${annualSavings.toFixed(2)}</p>
+            <p>That's like planting ${Math.round(annualSavings/50)} trees!</p>
+        `;
+        resultDiv.style.display = 'block';
+    }
+    
+    // Make function available globally
+    window.calculateSavings = calculateSavings;
+    
+    // ===== 3. FAQ TOGGLE =====
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    
+    faqQuestions.forEach(question => {
+        question.addEventListener('click', function() {
+            const answer = this.nextElementSibling;
+            
+            // Toggle current FAQ
+            if (answer.style.maxHeight) {
+                answer.style.maxHeight = null;
+            } else {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+            }
+        });
+    });
+    
+    // ===== 4. CONTACT FORM VALIDATION =====
+    const contactForm = document.getElementById('contactForm');
+    
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent page reload
+            
+            // Get form values
+            const name = this.querySelector('input[type="text"]').value.trim();
+            const email = this.querySelector('input[type="email"]').value.trim();
+            const message = this.querySelector('textarea').value.trim();
+            
+            // Simple validation
+            if (!name || !email || !message) {
+                alert('Please fill in all fields');
+                return;
+            }
+            
+            // Check email format
+            if (!email.includes('@') || !email.includes('.')) {
+                alert('Please enter a valid email address');
+                return;
+            }
+            
+            // Success message
+            alert('Thank you! Your message has been sent.');
+            
+            // Reset form
+            this.reset();
+        });
+    }
+    
+    // ===== 5. PROJECT FILTER (Portfolio Page) =====
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projects = document.querySelectorAll('.project-card');
+    
+    if (filterButtons.length > 0) {
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Get filter value
+                const filter = this.getAttribute('data-filter');
+                
+                // Show/hide projects
+                projects.forEach(project => {
+                    if (filter === 'all' || project.getAttribute('data-category') === filter) {
+                        project.style.display = 'block';
+                    } else {
+                        project.style.display = 'none';
+                    }
+                });
+            });
+        });
+    }
+});

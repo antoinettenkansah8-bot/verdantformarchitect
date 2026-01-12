@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Verdant Form Architects</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="site-nav container">
+      <div class="logo" tabindex="0">Verdant Form Architects</div>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <section class="contact-hero">
+      <div class="hero-content container">
+        <h1>Get In Touch</h1>
+        <p class="lede">Let's discuss how we can create sustainable solutions for your next project.</p>
+      </div>
+    </section>
+
+    <section class="container contact-section">
+      <!-- Contact Form -->
+      <div class="contact-form">
+        <h2>Send us a Message</h2>
+        <form id="contactForm">
+          <label for="name" style="display:block;font-weight:600;margin-bottom:0.25rem;color:#083a2a;">Your Name</label>
+          <input type="text" id="name" placeholder="John Doe" required style="width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(8,58,42,0.07);margin-bottom:.85rem;background:transparent;font-size:0.95rem;color:#0b2f2a">
+          
+          <label for="email" style="display:block;font-weight:600;margin-bottom:0.25rem;color:#083a2a;">Your Email</label>
+          <input type="email" id="email" placeholder="john@example.com" required style="width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(8,58,42,0.07);margin-bottom:.85rem;background:transparent;font-size:0.95rem;color:#0b2f2a">
+          
+          <label for="project-type" style="display:block;font-weight:600;margin-bottom:0.25rem;color:#083a2a;">Project Type</label>
+          <select id="project-type" required style="width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(8,58,42,0.07);margin-bottom:.85rem;background:transparent;font-size:0.95rem;color:#0b2f2a">
+            <option value="">Select a project type</option>
+            <option value="residential">Residential</option>
+            <option value="commercial">Commercial</option>
+            <option value="civic">Civic</option>
+            <option value="retrofit">Retrofit</option>
+            <option value="other">Other</option>
+          </select>
+          
+          <label for="message" style="display:block;font-weight:600;margin-bottom:0.25rem;color:#083a2a;">Your Message</label>
+          <textarea id="message" placeholder="Tell us about your project..." rows="5" required style="width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(8,58,42,0.07);margin-bottom:.85rem;background:transparent;font-size:0.95rem;color:#0b2f2a;min-height:140px;resize:vertical"></textarea>
+          
+          <button type="submit" style="display:inline-block;background:var(--accent);color:#fff;padding:.7rem 1rem;border-radius:10px;border:0;font-weight:700;cursor:pointer;box-shadow:0 10px 30px rgba(11,102,54,0.12);">Send Message</button>
+        </form>
+        <div id="form-message" style="margin-top:1rem;padding:1rem;border-radius:8px;display:none;"></div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <h4>Visit Our Studio</h4>
+        <p>123 Green Street<br>Accra, Ghana</p>
+        
+        <h4>Email</h4>
+        <p><a href="mailto:studio@verdantarchitects.com" style="color:var(--accent);text-decoration:none;">studio@verdantarchitects.com</a></p>
+        
+        <h4>Phone</h4>
+        <p><a href="tel:+233123456789" style="color:var(--accent);text-decoration:none;">+233 123 456 789</a></p>
+        
+        <h4>Hours</h4>
+        <p>Monday – Friday: 9:00 AM – 6:00 PM<br>
+        Saturday: By appointment<br>
+        Sunday: Closed</p>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="container" style="padding:2.25rem 0;">
+      <h2 style="text-align:center;margin-bottom:2rem;">Frequently Asked Questions</h2>
+      <div class="faq-section" style="max-width:700px;margin:0 auto;">
+        <div class="faq-item" style="background:var(--card);margin-bottom:1rem;border-radius:12px;overflow:hidden;box-shadow:0 12px 36px rgba(6,30,18,0.04);">
+          <button class="faq-question" style="width:100%;text-align:left;padding:1rem;background:transparent;border:0;border-bottom:1px solid rgba(8,58,42,0.06);font-weight:700;color:#083a2a;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            <span>What is your typical project timeline?</span>
+            <span style="font-size:1.2rem;">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:1rem;background:rgba(255,255,255,0.5);">
+            <p>Residential projects typically take 6-12 months from concept to completion. Commercial projects range from 12-24 months depending on scope and complexity.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" style="background:var(--card);margin-bottom:1rem;border-radius:12px;overflow:hidden;box-shadow:0 12px 36px rgba(6,30,18,0.04);">
+          <button class="faq-question" style="width:100%;text-align:left;padding:1rem;background:transparent;border:0;border-bottom:1px solid rgba(8,58,42,0.06);font-weight:700;color:#083a2a;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            <span>What certifications do you hold?</span>
+            <span style="font-size:1.2rem;">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:1rem;background:rgba(255,255,255,0.5);">
+            <p>Our team holds LEED Platinum, BREEAM Accreditation, and Green Building Council membership. All our team members maintain current professional licenses.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" style="background:var(--card);margin-bottom:1rem;border-radius:12px;overflow:hidden;box-shadow:0 12px 36px rgba(6,30,18,0.04);">
+          <button class="faq-question" style="width:100%;text-align:left;padding:1rem;background:transparent;border:0;border-bottom:1px solid rgba(8,58,42,0.06);font-weight:700;color:#083a2a;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            <span>Do you work with existing structures?</span>
+            <span style="font-size:1.2rem;">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:1rem;background:rgba(255,255,255,0.5);">
+            <p>Yes, we specialize in retrofitting and adaptive reuse projects. Many of our most rewarding projects involve transforming existing buildings into sustainable spaces.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" style="background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 12px 36px rgba(6,30,18,0.04);">
+          <button class="faq-question" style="width:100%;text-align:left;padding:1rem;background:transparent;border:0;border-bottom:1px solid rgba(8,58,42,0.06);font-weight:700;color:#083a2a;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            <span>What is your fee structure?</span>
+            <span style="font-size:1.2rem;">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:1rem;background:rgba(255,255,255,0.5);">
+            <p>We offer flexible engagement models: hourly consulting, fixed-fee design services, and percentage-of-construction-cost for full projects. Let's discuss what works best for your needs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2024 Verdant Form Architects</p>
+      <p>Email: studio@verdantarchitects.com | Phone: +233 123 456 789</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

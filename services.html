@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — Verdant Form Architects</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="site-nav container">
+      <div class="logo" tabindex="0">Verdant Form Architects</div>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="services-page">
+    <section class="services-hero">
+      <div class="hero-content container">
+        <h1>Our Services</h1>
+        <p class="lede">Comprehensive sustainable design solutions tailored to your vision and environmental goals.</p>
+      </div>
+    </section>
+
+    <section class="container services-section">
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🌱</div>
+          <h3 class="service-title">Sustainable Design Consultation</h3>
+          <p class="service-desc">Whole-system approach to eco-friendly building design, from concept through detailed development.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <h3 class="service-title">Energy Efficiency Retrofitting</h3>
+          <p class="service-desc">Upgrade existing structures for better performance, reducing energy consumption by up to 40%.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">♻️</div>
+          <h3 class="service-title">Green Material Sourcing</h3>
+          <p class="service-desc">Locally sourced, recycled, and low-impact materials selected for durability and sustainability.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💨</div>
+          <h3 class="service-title">Passive Design Strategy</h3>
+          <p class="service-desc">Natural ventilation, thermal mass optimization, and daylight planning for reduced mechanical systems.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💧</div>
+          <h3 class="service-title">Water Management Systems</h3>
+          <p class="service-desc">Rainwater harvesting, greywater recycling, and efficient irrigation design solutions.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📊</div>
+          <h3 class="service-title">Certification & Compliance</h3>
+          <p class="service-desc">LEED, BREEAM, and Green Building Council certification guidance and documentation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Calculator -->
+    <section class="container" style="padding:2.25rem 0;">
+      <h2 style="text-align:center;margin-bottom:1rem;">Energy Savings Estimator</h2>
+      <div style="background:var(--card);padding:2rem;border-radius:12px;max-width:600px;margin:0 auto;box-shadow:0 12px 36px rgba(6,30,18,0.04);">
+        <div class="calculator-container">
+          <label style="display:block;margin-bottom:1rem;">
+            <strong>Building Type:</strong>
+            <select id="building-type" style="width:100%;padding:0.5rem;margin-top:0.25rem;border:1px solid rgba(8,58,42,0.1);border-radius:8px;">
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+            </select>
+          </label>
+          <label style="display:block;margin-bottom:1rem;">
+            <strong>Current Monthly Energy Bill ($):</strong>
+            <input type="number" id="energy-bill" placeholder="500" style="width:100%;padding:0.5rem;margin-top:0.25rem;border:1px solid rgba(8,58,42,0.1);border-radius:8px;">
+          </label>
+          <button onclick="calculateSavings()" style="width:100%;padding:0.7rem;background:var(--accent);color:#fff;border:0;border-radius:8px;font-weight:700;cursor:pointer;">Calculate Savings</button>
+          <div id="result" style="margin-top:1rem;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2024 Verdant Form Architects</p>
+      <p>Email: studio@verdantarchitects.com | Phone: +233 123 456 789</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
